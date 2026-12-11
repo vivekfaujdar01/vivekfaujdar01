@@ -284,24 +284,29 @@ public class VivekFaujdar {
 
 ---
 
-## Certifications
+## Contribution Snake
 
-<details>
-<summary><b>View certifications and training</b></summary>
+<div align="center">
 
-<br/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/vivekfaujdar01/vivekfaujdar01/output/github-snake-dark.svg"
+  />
 
-| Certification | Platform |
-|---|---|
-| Java Programming | IamNeo |
-| Cloud Computing | NPTEL |
-| The Bits and Bytes of Computer Networking | Coursera |
-| Linux Mastery: From Basics to Advance | GeeksforGeeks |
-| MERN Full Stack Development Training | Gokboru Tech |
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/vivekfaujdar01/vivekfaujdar01/output/github-snake.svg"
+  />
 
-</details>
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/vivekfaujdar01/vivekfaujdar01/output/github-snake.svg"
+  />
+</picture>
 
----
+</div>
+
 
 ## Connect With Me
 
