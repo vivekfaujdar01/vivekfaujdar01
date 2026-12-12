@@ -230,9 +230,6 @@ public class VivekFaujdar {
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/vivekfaujdar01/">
-  <img width="65%" src="https://leetcard.jacoblin.cool/vivekfaujdar01?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics"/>
-</a>
 
 </div>
 
